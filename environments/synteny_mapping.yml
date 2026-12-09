@@ -1,0 +1,6 @@
+name: synteny_mapping
+channels:
+  - conda-forge
+dependencies:
+  - ca-certificates=2026.11.20=hbd8a1cb_0
+prefix: /scratch/aemartin11/BSC426_526_Fall2026/.conda/envs/synteny_mapping

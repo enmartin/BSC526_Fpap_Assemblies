@@ -1,0 +1,7 @@
+name: isoseq_4.3.0
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - pbmm2=26.2.99=h9ee0642_0
+prefix: /scratch/aemartin11/BSC426_526_Fall2026/.conda/envs/isoseq_4.3.0
